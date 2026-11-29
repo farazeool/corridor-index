@@ -1,30 +1,30 @@
 {
- "fetchedAt": "2026-11-28T15:39:05.740Z",
+ "fetchedAt": "2026-11-29T15:40:35.362Z",
  "defillama": {
   "source": "https://api.llama.fi/summary/fees/near-intents and /summary/dexs/near-intents",
   "volumeUsd": {
-   "d24": 129319258,
-   "d30": 4305032844,
-   "y1": 33308082740
+   "d24": 79765776,
+   "d30": 4243074797,
+   "y1": 33293767536
   },
   "feesUsd": {
-   "d24": 231043,
-   "d30": 8090437,
-   "y1": 54154194
+   "d24": 142044,
+   "d30": 8033226,
+   "y1": 54105176
   },
   "revenueUsd": {
-   "d30": 1640252,
-   "y1": 9940597.05
+   "d30": 1577771,
+   "y1": 9973109.05
   }
  },
  "nearPriceUsd": {
   "source": "https://coins.llama.fi/prices/current/coingecko:near",
-  "price": 2.95151864
+  "price": 2.9642258550000005
  },
  "nearRpc": {
   "source": "https://rpc.mainnet.fastnear.com block (final) + EXPERIMENTAL_protocol_config",
-  "height": 226626437,
-  "totalSupplyNear": 1312933614.7,
+  "height": 226779313,
+  "totalSupplyNear": 1313034579.848,
   "maxInflationRate": [
    1,
    40
