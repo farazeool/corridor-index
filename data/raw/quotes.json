@@ -1,160 +1,160 @@
 {
  "source": "NEAR Intents 1Click API, POST https://1click.chaindefuser.com/v0/quote with dry: true (no funds move)",
- "at": "2026-12-16T02:25:49.364Z",
+ "at": "2026-12-16T17:20:54.406Z",
  "rows": [
   {
    "from": "USDC@base",
    "to": "USDT@tron",
    "amountIn": 200,
-   "amountOut": 199.532181,
+   "amountOut": 199.509476,
    "seconds": 90
   },
   {
    "from": "USDC@base",
    "to": "USDT@tron",
    "amountIn": 500,
-   "amountOut": 499.582948,
-   "seconds": 90
+   "amountOut": 499.352263,
+   "seconds": 92
   },
   {
    "from": "USDC@eth",
    "to": "USDT@tron",
    "amountIn": 200,
-   "amountOut": 199.529316,
+   "amountOut": 199.507894,
    "seconds": 100
   },
   {
    "from": "USDC@eth",
    "to": "USDT@tron",
    "amountIn": 500,
-   "amountOut": 499.570438,
-   "seconds": 100
+   "amountOut": 499.402754,
+   "seconds": 102
   },
   {
    "from": "USDC@arb",
    "to": "USDT@tron",
    "amountIn": 200,
-   "amountOut": 199.528306,
-   "seconds": 80
+   "amountOut": 199.440791,
+   "seconds": 82
   },
   {
    "from": "USDC@arb",
    "to": "USDT@tron",
    "amountIn": 500,
-   "amountOut": 499.569775,
+   "amountOut": 499.531905,
    "seconds": 80
   },
   {
    "from": "USDC@sol",
    "to": "USDT@tron",
    "amountIn": 200,
-   "amountOut": 199.535265,
-   "seconds": 75
+   "amountOut": 199.440791,
+   "seconds": 77
   },
   {
    "from": "USDC@sol",
    "to": "USDT@tron",
    "amountIn": 500,
-   "amountOut": 499.590077,
-   "seconds": 75
+   "amountOut": 499.352263,
+   "seconds": 77
   },
   {
    "from": "USDC@base",
    "to": "USDT@bsc",
    "amountIn": 200,
-   "amountOut": 200.20284336915856,
-   "seconds": 38
+   "amountOut": 200.11104876255112,
+   "seconds": 40
   },
   {
    "from": "USDC@base",
    "to": "USDT@bsc",
    "amountIn": 500,
-   "amountOut": 500.36276330623633,
+   "amountOut": 499.93845395632513,
    "seconds": 40
   },
   {
    "from": "USDC@sol",
    "to": "USDT@bsc",
    "amountIn": 200,
-   "amountOut": 200.20720702146193,
-   "seconds": 23
+   "amountOut": 200.11100176729812,
+   "seconds": 25
   },
   {
    "from": "USDC@sol",
    "to": "USDT@bsc",
    "amountIn": 500,
-   "amountOut": 500.5329845859319,
+   "amountOut": 500.32283557754465,
    "seconds": 23
   },
   {
    "from": "USDT@tron",
    "to": "USDT@bsc",
    "amountIn": 200,
-   "amountOut": 199.768161506753,
+   "amountOut": 199.7688633634824,
    "seconds": 83
   },
   {
    "from": "USDT@tron",
    "to": "USDT@bsc",
    "amountIn": 500,
-   "amountOut": 499.4363320972111,
+   "amountOut": 499.43734614009963,
    "seconds": 83
   },
   {
    "from": "USDC@base",
    "to": "USDC@sol",
    "amountIn": 200,
-   "amountOut": 199.932047,
+   "amountOut": 199.950896,
    "seconds": 32
   },
   {
    "from": "USDC@base",
    "to": "USDC@sol",
    "amountIn": 500,
-   "amountOut": 499.845061,
-   "seconds": 32
+   "amountOut": 499.838919,
+   "seconds": 34
   },
   {
    "from": "USDT@tron",
    "to": "USDC@sol",
    "amountIn": 200,
-   "amountOut": 199.493098,
-   "seconds": 77
+   "amountOut": 199.485823,
+   "seconds": 79
   },
   {
    "from": "USDT@tron",
    "to": "USDC@sol",
    "amountIn": 500,
-   "amountOut": 498.74426,
+   "amountOut": 498.849015,
    "seconds": 77
   },
   {
    "from": "USDC@pol",
    "to": "USDT@tron",
    "amountIn": 200,
-   "amountOut": 199.509158,
+   "amountOut": 199.440791,
    "seconds": 92
   },
   {
    "from": "USDC@pol",
    "to": "USDT@tron",
    "amountIn": 500,
-   "amountOut": 499.518011,
+   "amountOut": 499.35359,
    "seconds": 90
   },
   {
    "from": "USDT@eth",
    "to": "USDT@tron",
    "amountIn": 200,
-   "amountOut": 199.277697,
-   "seconds": 100
+   "amountOut": 199.259454,
+   "seconds": 102
   },
   {
    "from": "USDT@eth",
    "to": "USDT@tron",
    "amountIn": 500,
-   "amountOut": 498.946155,
-   "seconds": 100
+   "amountOut": 498.898917,
+   "seconds": 102
   }
  ]
 }
