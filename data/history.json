@@ -488,5 +488,15 @@
   "winShare500": 0.6020698268290577,
   "intentsLegPct": 0.26,
   "nearPriceUsd": 2.6497102800000003
+ },
+ {
+  "at": "2027-01-01T15:03:36.698Z",
+  "winShare": 0.737240637041625,
+  "winsCorridors": 125,
+  "winsVolume": 290433000000,
+  "revenueShare": 0.108555395824274,
+  "winShare500": 0.5894919608271184,
+  "intentsLegPct": 0.26,
+  "nearPriceUsd": 2.6765
  }
 ]
